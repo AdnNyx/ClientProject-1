@@ -1,0 +1,75 @@
+/* Pengaturan tata letak kertas A4 Portrait untuk preview & cetak fisik laporan PKB */
+.print-sheet {
+    width: 100%;
+    max-width: 210mm;
+    min-height: 297mm;
+    margin: 0 auto;
+    padding: 14mm 15mm;
+    background-color: #ffffff;
+    color: #181a20;
+    border: 1px solid #eaecef;
+}
+
+table.tire-report-table {
+    width: 100%;
+    border-collapse: collapse;
+}
+
+table.tire-report-table th,
+table.tire-report-table td {
+    border: 1px solid #cdd1d6;
+    padding: 6px 8px;
+    vertical-align: top;
+}
+
+table.tire-report-table td.notes-cell {
+    word-wrap: break-word;
+    overflow-wrap: break-word;
+    word-break: break-word;
+}
+
+@media print {
+    @page {
+        size: A4 portrait;
+        margin: 14mm 15mm;
+    }
+
+    body {
+        background-color: #ffffff !important;
+        color: #181a20 !important;
+        font-size: 10pt;
+        -webkit-print-color-adjust: exact;
+        print-color-adjust: exact;
+    }
+
+    .no-print,
+    nav,
+    aside,
+    footer.app-footer {
+        display: none !important;
+    }
+
+    .print-sheet {
+        width: 100% !important;
+        max-width: none !important;
+        min-height: auto !important;
+        margin: 0 !important;
+        padding: 0 !important;
+        border: none !important;
+        box-shadow: none !important;
+    }
+
+    table.tire-report-table thead {
+        display: table-header-group;
+    }
+
+    table.tire-report-table tr {
+        break-inside: avoid;
+        page-break-inside: avoid;
+    }
+
+    .signature-block {
+        break-inside: avoid;
+        page-break-inside: avoid;
+    }
+}
