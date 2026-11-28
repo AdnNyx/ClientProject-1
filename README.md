@@ -241,11 +241,3 @@ php artisan test
 
 ---
 
-## 10. Dokumentasi Arsitektur & Kontrak Teknis
-
-Seluruh pedoman pengembangan, aturan anti-regresi, dan spesifikasi kontrak sistem terdokumentasi lengkap pada repositori ini:
-* [`AGENTS.md`](AGENTS.md) — Standar rekayasa perangkat lunak, struktur modul, konvensi MySQL, dan prosedur backup.
-* [`Antigravity.md`](Antigravity.md) — Protokol operasional, *guardrails* anti-regresi, dan matriks penanganan *edge case*.
-* [`DESIGN.md`](DESIGN.md) — Blueprint arsitektur IPO, ERD MySQL, matriks evaluasi ban, dan sistem desain antarmuka.
-* [`PROGRESS.md`](PROGRESS.md) — Peta jalan pengembangan bertahap dan catatan *handoff*.
-* [`CONTRACT.md`](CONTRACT.md) — Kontrak validasi input/output, matriks RBAC, dan *Acceptance Criteria* tiap fitur.
