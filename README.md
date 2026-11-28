@@ -177,7 +177,7 @@ Basis data menggunakan mesin penyimpanan `InnoDB` dengan tipe data presisi (`DEC
 
 1. **Clone Repositori**
    ```bash
-   git clone [https://github.com/AdnNyx/ClientProject-1.git](https://github.com/AdnNyx/ClientProject-1.git)
+   git clone https://github.com/AdnNyx/ClientProject-1.git
    cd ClientProject-1
    ```
 
