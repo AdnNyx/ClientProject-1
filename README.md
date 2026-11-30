@@ -13,6 +13,8 @@
 
 Sistem ini mengevaluasi parameter teknis setiap roda kendaraan secara otomatis terhadap standar kelayakan aktif di basis data, menyimpan *historical snapshot* regulasi pada setiap sesi pengujian, serta menghasilkan laporan resmi terstandar siap cetak (**ISO A4 Portrait**) dan dokumen **PDF**.
 
+Demo : [WebApp](https://cekban.my.id)
+
 ---
 
 </div>
